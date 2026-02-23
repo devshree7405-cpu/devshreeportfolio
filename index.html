@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devshree — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-cir cir-1"></div>
+  <div class="bg-cir cir-2"></div>
+  <div class="bg-cir cir-3"></div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="logo">Dev<span>shree</span></div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Phone NAV -->
+  <div class="phone-nav" id="phoneNav">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="#feedback">Feedback</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div>✨Open to Internships</div>
+    <h1 class="hero-title reveal">Hi, I'm <br><span class="gradient-text">Devshree</span></h1>
+    <p class="hero-sub reveal">Passionate about crafting clean, meaningful digital experiences through frontend development and constantly learning new technologies.</p>
+    <div class="hero-actions reveal">
+      <a href="#projects" class="btn btn-primary">View My Work <span class="btn-icon">→</span></a>
+      <a href="#about" class="btn btn-ghost">About Me</a>
+    </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME -->
+ <section id="about">
+  <h2 class="section-title reveal">About Me</h2>
+
+  <div class="about-wrapper">
+    <!-- PHOTO -->
+    <div class="about-photo">
+      <div class="photo-frame">
+        <img src="hero_sec_photo.png" alt="Devshree" class="about-img">
+
+        <div class="photo-ring"></div>
+        <div class="photo-dot dot-1"></div>
+        <div class="photo-dot dot-2"></div>
+      </div>
+    </div>
+
+      <div class="about-content">
+        <h3 class="about-greeting">Nice to meet you! 👋</h3>
+        <p class="about-bio">
+          I'm <strong>Devshree</strong>, a B.Tech. Computer Engineering student at G H Raisoni International Skill Tech University.
+          I bring a strong mix of technical knowledge and creative thinking to everything I build — from writing clean code to designing experiences 
+          that people actually enjoy using.
+        </p>
+        <p class="about-bio">
+          My journey in tech started with creativity — designing Instagram posts, 
+          crafting logos, and bringing ideas to life visually. That passion for design 
+          naturally led me to development, where I built my first tech project and 
+          realized I love both sides of the craft — making things look great and 
+          making them work flawlessly. </p>
+        <div class="about-tags">
+          <span class="about-tag">🎓 Computer Engineering</span>
+          <span class="about-tag">💻 Frontend Developer</span>
+          <span class="about-tag">🚀 Lifelong Learner</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+
+    <h2 class="section-title reveal">Skills &amp; Technologies</h2>
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <div class="skill-icon">⟨/⟩</div>
+        <div class="skill-name">HTML</div>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:85%"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">✦</div>
+        <div class="skill-name">CSS</div>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:90%"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">JS</div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:60%"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">Figma</div>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:95%"></div></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">☕</div>
+        <div class="skill-name">Java</div>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:55%"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🐍</div>
+        <div class="skill-name">Python</div>
+        <div class="skill-bar"><div class="skill-fill" style="--pct:95%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2 class="section-title reveal">Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-number">01</div>
+        <div class="project-tag">HTML · CSS · JS</div>
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio designed with a clean blue aesthetic, scroll animations, and responsive layout to showcase skills and projects.</p>
+        <div class="project-footer">
+          <span class="project-status">Completed</span>
+          <a href="#" class="project-link">View →</a>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-number">02</div>
+        <div class="project-tag">Java</div>
+        <h3>Pune Metro Application</h3>
+        <p>A Java-based application for the Pune Metro system — includes route planning, station info, and fare calculation for a seamless commuter experience.</p>
+        <div class="project-footer">
+          <span class="project-status">Completed</span>
+          <a href="https://github.com/devshree7405-cpu/Pune-Metro-App/deployments/github-pages" class="project-link">View →</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-number">03</div>
+        <div class="project-tag">Figma · UI/UX Design</div>
+        <h3>Figma UI Design</h3>
+        <p>Designed visually appealing interfaces using Figma — including wireframes, prototypes, and polished UI components for real-world use cases.</p>
+        <div class="project-footer">
+          <span class="project-status">Completed</span>
+          <a href="https://www.figma.com/design/FgxcX2Zmq5q4wFGuOt1Lco/Untitled?node-id=0-1&p=f&t=H0MzsYT174WKm2C5-0" target="_blank" class="project-link">View →</a>
+        </div>
+      </div>
+
+      <div class="project-card project-card--cta reveal">
+        <div class="project-number">✦</div>
+        <h3>More Coming Soon</h3>
+        <p>Currently working on <strong>Campus Placement Preparation Web application</strong>. Stay tuned for updates!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 class="section-title reveal">Get In Touch/Give Feedback</h2>
+    <div class="contact-wrapper reveal">
+      <div class="contact-info">
+        <p>I'm open to internships, jobs , or just a chat about tech. Drop me a message!</p>
+        <div class="contact-links">
+          <a href="mailto:devshree.dhande.cre@ghristu.edu.in" class="contact-item">
+            <span class="ci-icon">✉</span> devshree.dhande.cre@ghristu.edu.in
+          </a>
+          <a href="https://www.linkedin.com/in/devshree-dhande-a0bb86343/" class="contact-item">
+            <span class="ci-icon">in</span> LinkedIn
+          </a>
+          <a href="#" class="contact-item">
+            <span class="ci-icon">⌥</span> GitHub
+          </a>
+        </div>
+      </div>
+      <form id="feedbackForm" class="contact-form" novalidate>
+        <div class="form-group">
+          <input type="text" id="name" placeholder=" " required>
+          <label for="name">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder=" " required>
+          <label for="email">Your Email</label>
+        </div>
+        <div class="form-group">
+          <textarea id="message" placeholder=" " rows="4" required></textarea>
+          <label for="message">Your Message</label>
+        </div>
+
+        <!-- FIX: error paragraphs placed correctly under each field -->
+        <p class="field-error" id="nameError"></p>
+        <p class="field-error" id="emailError"></p>
+        <p class="field-error" id="messageError"></p>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          <span class="btn-text">Send Message</span>
+          <span class="btn-icon">→</span>
+        </button>
+
+        <div id="successBanner" class="success-banner" style="display:none">
+          <span class="success-icon">✓</span>
+          <div>
+            <strong>Message sent successfully!</strong>
+            <p>Thanks for reaching out — I'll get back to you soon.</p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FEEDBACK — Separate Section -->
+  <!-- FIX: removed 'reveal' from feedbackEmpty so JS fully controls its visibility -->
+  <section id="feedback">
+    <h2 class="section-title reveal">Submitted Feedback</h2>
+    <div id="feedbackEmpty" class="feedback-empty" style="display:none">
+      <div class="feedback-empty-icon">💬</div>
+      <p>No feedback yet. Be the first to leave a message!</p>
+      <a href="#contact" class="btn btn-primary" style="margin-top:20px">Leave Feedback</a>
+    </div>
+    <div id="feedbackList" class="feedback-list"></div>
+    <div id="clearWrapper" style="display:none; text-align:center; margin-top:32px;">
+      <button id="clearBtn" class="btn-clear">🗑 Clear All Feedback</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="logo">Dev<span>shree</span></div>
+      <p>© 2026 Devshree. All Rights Reserved.</p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#feedback">Feedback</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
